@@ -1,5 +1,10 @@
-## At the module level
-## Inside functions
+The rules to determin global variables to be transformed to instance variables
+
+Any global variable that:
+- is referenced in a function, and
+- is defined at the module level by an assignment operation.
+
+There can be a global variable such that it is referenced in a function but is not defined at the module level by an assignment operation.
 
 Inside functions that are defined directly in its module
 
