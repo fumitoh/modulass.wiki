@@ -1,4 +1,4 @@
-The rules to determin global variables to be transformed to instance variables
+The rules for determining which global variables should be transformed into instance variables.
 
 Any global variable that:
 - is referenced in a function, and
