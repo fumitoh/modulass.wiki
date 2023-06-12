@@ -7,9 +7,10 @@ Any global variable that:
 There can be a global variable such that it is referenced in a function but is not defined at the module level by an assignment operation.
 
 Such a variable can either be
+- A builtin name that is not redefined by assignment,
 - Defined at the module level by one of the import statments,
 - Defined in a function definition by a `global` keyword, or
-- Not defined. 
+- Not defined at the module level. 
 
 
 Inside functions that are defined directly in its module
